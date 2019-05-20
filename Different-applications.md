@@ -18,7 +18,7 @@ definition of genderDisplay function can be as follow:
 <pre>
 function genderDisplay(key,value,item,targetNode,contextNode,namespace){
   if (value === "Male")
-    return "<i class='fa fa-mars' style='font-size:24px;color:red'></i>";
+    return "&lt;i class='fa fa-mars' style='font-size:24px;color:red'></i>";
   else
     return "<i class='fa fa-venus' style='font-size:24px;color:purple'></i>";
 }
