@@ -20,7 +20,7 @@ function genderDisplay(key,value,item,targetNode,contextNode,namespace){
   if (value === "Male")
     return "&lt;i class='fa fa-mars' style='font-size:24px;color:red'></i>";
   else
-    return "<i class='fa fa-venus' style='font-size:24px;color:purple'></i>";
+    return "&lt;i class='fa fa-venus' style='font-size:24px;color:purple'></i>";
 }
 </pre>
 to see the result you can open the recipe02.html file.
