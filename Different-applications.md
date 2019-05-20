@@ -15,11 +15,12 @@ This is a specific case of using the derivations of a field value i.e. the resul
 {"field":"gender","node":"//*[@id='gender']","operation":"INSERT","fn":genderDisplay},
 This says that apply the genderDisplay function on the field's value before inserting on the node.
 definition of genderDisplay function can be as follow:
-
+<pre>
 function genderDisplay(key,value,item,targetNode,contextNode,namespace){
   if (value === "Male")
     return "<i class='fa fa-mars' style='font-size:24px;color:red'></i>";
   else
     return "<i class='fa fa-venus' style='font-size:24px;color:purple'></i>";
 }
+</pre>
 to see the result you can open the recipe02.html file.
